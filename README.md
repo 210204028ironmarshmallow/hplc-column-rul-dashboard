@@ -1,4 +1,5 @@
 # HPLC Column Health & RUL Prediction Dashboard
+https://hplc-column-rul-dashboardgit-jf6iuhndr5czvmpztbqvr8.streamlit.app
 
 An interactive **Streamlit** application that monitors HPLC column degradation and predicts **Remaining Useful Life (RUL)** using both classical regression and **XGBoost** machine learning.
 

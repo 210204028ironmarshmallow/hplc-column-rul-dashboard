@@ -22,3 +22,5 @@ An interactive **Streamlit** application that monitors HPLC column degradation a
 pip install -r requirements.txt
 streamlit run app.py
 ```
+"Bu uygulama eğitim ve portföy amaçlı bir prototiptir; gerçek laboratuvar/GMP kararları için tek başına kullanılmamalıdır."
+"This application is a prototype intended for educational and portfolio purposes; it should not be used on its own for actual laboratory or GMP-related decisions."
